@@ -1,0 +1,111 @@
+/* jQuery Validation Styles */
+
+/* Input Error State */
+input.input-error,
+textarea.input-error {
+  border-color: #e74c3c !important;
+  background-color: #fadbd8;
+}
+
+input.input-error:focus,
+textarea.input-error:focus {
+  outline: none;
+  border-color: #c0392b !important;
+  box-shadow: 0 0 5px rgba(231, 76, 60, 0.5);
+}
+
+/* Input Success State */
+input.input-success,
+textarea.input-success {
+  border-color: #27ae60 !important;
+  background-color: #d5f4e6;
+}
+
+input.input-success:focus,
+textarea.input-success:focus {
+  outline: none;
+  border-color: #229954 !important;
+  box-shadow: 0 0 5px rgba(39, 174, 96, 0.5);
+}
+
+/* Error Message Styling */
+.error-message {
+  color: #e74c3c;
+  font-size: 0.85rem;
+  display: block;
+  margin-top: 5px;
+  padding: 5px;
+  background-color: #fadbd8;
+  border-left: 3px solid #e74c3c;
+  border-radius: 2px;
+  animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Success Message Styling (optional) */
+.success-message {
+  color: #27ae60;
+  font-size: 0.85rem;
+  display: block;
+  margin-top: 5px;
+  padding: 5px;
+  background-color: #d5f4e6;
+  border-left: 3px solid #27ae60;
+  border-radius: 2px;
+}
+
+/* Form Group with Validation */
+.form-group.has-error {
+  margin-bottom: 25px;
+}
+
+.form-group.has-success {
+  margin-bottom: 20px;
+}
+
+/* Validation Icon (optional) */
+.validation-icon {
+  position: relative;
+  display: inline-block;
+}
+
+.validation-icon::after {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  font-size: 18px;
+}
+
+input.input-success ~ .validation-icon::after {
+  content: '✓';
+  color: #27ae60;
+}
+
+input.input-error ~ .validation-icon::after {
+  content: '✕';
+  color: #e74c3c;
+}
+
+/* Disabled State */
+input:disabled,
+textarea:disabled {
+  background-color: #ecf0f1;
+  cursor: not-allowed;
+}
+
+/* Focus Ring */
+input:focus:not(.input-error):not(.input-success),
+textarea:focus:not(.input-error):not(.input-success) {
+  border-color: #3498db;
+  box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+}
